@@ -1,0 +1,1 @@
+-- Cleared for auto-ddl generation
